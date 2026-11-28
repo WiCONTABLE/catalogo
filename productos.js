@@ -45,23 +45,7 @@ const productos = [
         youtube: "https://youtu.be/ehYYA0f8vws",
         fotos: ["img/p2-0.webp", "img/p2-1.webp", "img/p2-2.webp","img/p2-3.webp","img/p2-4.webp","img/p2-5.webp","img/p2-6.webp"]
     }, 
-            
-     {
-        id: 14,
-        nombre: "PDF Extract PRO",
-        url: "pdfextractpro.html",
-        formato: "Ejecutable .exe",
-        mostrarTecnica: true,
-etiqueta: "ACTIVA",
-        desc: "<b>REF009</b><p><b>Concilias Bancos?</b>; esta es una herramienta orientada principalmente a profesionales de finanzas, contabilidad, ingeniería y análisis de datos que requieren estructurar información tabular atrapada en archivos PDF. <br><br><b>Nota importante:</b> Incluye beneficios que todo aquel que analiza datos debe tener si tu día a día es conciliar bancos, garantizando la privacidad y manejando informacion cofidencial de manera local sin exponer en la web.</b>",
-        caracteristicas: ["<p><b>Conversión avanzada a Excel:</b> Es su función más destacada. Permite seleccionar tablas manualmente o usar detección automática para exportar datos limpios a .xlsx o .csv, ajustando filas, columnas y delimitadores antes de convertir.</p>","<p><b>Múltiples formatos de salida:</b> Convierte archivos PDF a Word, PowerPoint, AutoCAD (DWG/DXF), HTML, imágenes y texto plano.</p>", "<p><b>Motor OCR integrado:</b> Reconoce y extrae texto o tablas desde documentos escaneados o imágenes fotográficas en varios idiomas.</p>" , "<p><b>Procesamiento por lotes (Batch):</b> Permite convertir carpetas enteras de archivos PDF de manera simultánea sin intervención manual paso a paso.</p>", "<p><b>Edición y seguridad:</b> Incluye herramientas para modificar texto directamente en el PDF, agregar páginas, crear formularios interactivos, añadir firmas digitales y cifrar con contraseñas.</p>"],
-        nota: "Se trata de una aplicación ejecutable (EXE) ajustada para mantener siempre la sesión activa y sin límites de tiempo; la aplicación se mantiene a la fecha completamente estable. <br><br><p><b>Acompañamiento AnyDesk:</b> Se recomienda tener instalado AnyDesk para conectarnos remotamente, asistir la instalación y realizar pruebas de funcionalidad con sus archivos PDF.</p> <br><p>Manejamos pago local COP y Binance USDT (Precio: <b>USDT $7</b> mediante Binance).</p> <br><div class=\"warranty-policy-box\" style=\"margin-top: 12px; padding: 14px 16px; background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.25); border-radius: 10px;\"><strong style=\"color: var(--text-primary); font-size: 0.95rem; display: block; margin-bottom: 8px;\">Garantía y Licencia Permanente:</strong><ul style=\"margin: 0 0 10px 18px; padding: 0; font-size: 0.88rem; color: var(--text-secondary); line-height: 1.55;\"><li><b>Sesión continua:</b> Herramienta optimizada sin vencimiento de licencia ni cobros periódicos.</li><li><b>Recomendación clave:</b> Se recomienda no actualizar y mantener la versión inicial para garantizar la compatibilidad local.</li></ul><p style=\"margin: 0; font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;\"><b>Importante:</b> Para hacer efectiva la garantía y asistencia técnica es indispensable permitir la conexión remota vía AnyDesk.</p></div>",
-        precio: "COP $20.000",
-        tipoPago: "Pago único",
-        video: "video/pdfextractpro.mp4",
-        youtube: "https://youtu.be/Oi_HuA9jlL0",
-        fotos: ["img/p14-0.webp", "img/p14-1.webp", "img/p14-2.webp"]
-    },
+           
      {
         id: 3,
         nombre: "Consulta Datos NIT (DIAN)",
@@ -78,6 +62,22 @@ etiqueta: "ACTIVA",
         youtube: "https://www.youtube.com/watch?v=1wLEFzIwj38",
         fotos: ["img/p3-0.webp", "img/p3-1.webp"]
     }, 
+  {
+        id: 12,
+        nombre: "Reportes Renta P.N A.G2025 (DIAN)",
+        url: "reporte-rentapn.html",
+        formato: "Extensión Web .crx",
+        mostrarTecnica: true,
+        etiqueta: "ACTIVA",
+        desc: "<b>REF002</b><p>Accede desde Windows y/o macOS y ahorra tiempo en esta temporada de Renta de Personas Naturales (Año Gravable 2025). Descarga y renombra automáticamente tus listados de facturas electrónicas y exógena sugerida para una validación rápida, precisa y sin esfuerzo de reportes desde periodos 2013 a 2025.<p> <br><p>Además, puedes iniciar el aplicativo y elegir las 3 opciones de descarga, mientras estas en la sesión del contribuyente.<p><br><b>Actualizada el 21-07-2026</b>",
+        caracteristicas: ["Inicia sesión del contribuyente.", "Puedes descargar masivamente reportes de exógena sugerida.", "Puedes descargar masivamente reportes factura electrónica y sus PDF's.", "Puedes descargar masivamente formularios 110/210 presentados.","Analizador tributario de exógena", "Esta herramienta es de apoyo para la temporada Agto a Oct 2026."],
+        nota: "<p>Para brindarle un soporte técnico oportuno, requerimos conectarnos de forma remota a su equipo a través de <b>AnyDesk</b>.</p><br><p>Tenga en cuenta que este acceso quedará registrado de manera individual en cada computadora durante la instalación. Por su seguridad, nuestro equipo se comunicará exclusivamente al número de móvil o @usuario registrado con nosotros.</p><br><p>Asimismo, le recordamos que el funcionamiento de nuestra herramienta depende de plataformas de terceros integradas; cualquier cambio en los parámetros de dichas plataformas nos exime de responsabilidad sobre la continuidad del servicio.</p><br><p><b>RECUERDE:</b> Es importante ver el videotutorial antes de adquirir la herramienta. Le pedimos disponer de unos 15 minutos mientras realizamos la instalación y pruebas ingresando a un perfil de contribuyente.</p><br><div class=\"warranty-policy-box\" style=\"margin-top: 14px; padding: 14px 16px; background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.25); border-radius: 10px;\"><strong style=\"color: var(--text-primary); font-size: 0.95rem; display: block; margin-bottom: 8px;\">Garantía y Licencia de Uso:</strong><ul style=\"margin: 0 0 10px 18px; padding: 0; font-size: 0.88rem; color: var(--text-secondary); line-height: 1.55;\"><li><b>Licencia sin fecha de vencimiento:</b> Herramienta de pago único para la temporada tributaria sin cobros mensuales.</li><li><b>Entrega probada:</b> Asistencia para validar la descarga de reportes y formularios en su perfil de prueba.</li></ul><p style=\"margin: 0; font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;\"><b>Soporte técnico:</b> Conexión y acompañamiento paso a paso vía AnyDesk en su computador.</p></div>",
+        precio: "COP $20.000",
+        tipoPago: "Pago único",
+        video: "video/ReportePN.mp4",
+        youtube: "https://youtu.be/qa_wJjN3Nvo",
+        fotos: ["img/p12-0.webp", "img/p12-1.webp", "img/p12-2.webp", "img/p12-3.webp"]
+    },
      {
         id: 13,
         nombre: "Trámites Digitales (DIAN)",
@@ -116,22 +116,23 @@ etiqueta: "DISPONIBLE",
         video: "",
         fotos: ["img/p11-0.webp", "img/p11-1.webp", "img/p11-2.webp", "img/p11-3.webp", "img/p11-4.webp"]
     },
-      {
-        id: 12,
-        nombre: "Reportes Renta P.N A.G2025 (DIAN)",
-        url: "reporte-rentapn.html",
-        formato: "Extensión Web .crx",
+  {
+        id: 14,
+        nombre: "PDF Extract PRO",
+        url: "pdfextractpro.html",
+        formato: "Ejecutable .exe",
         mostrarTecnica: true,
-        etiqueta: "ACTIVA",
-        desc: "<b>REF002</b><p>Accede desde Windows y/o macOS y ahorra tiempo en esta temporada de Renta de Personas Naturales (Año Gravable 2025). Descarga y renombra automáticamente tus listados de facturas electrónicas y exógena sugerida para una validación rápida, precisa y sin esfuerzo de reportes desde periodos 2013 a 2025.<p> <br><p>Además, puedes iniciar el aplicativo y elegir las 3 opciones de descarga, mientras estas en la sesión del contribuyente.<p><br><b>Actualizada el 21-07-2026</b>",
-        caracteristicas: ["Inicia sesión del contribuyente.", "Puedes descargar masivamente reportes de exógena sugerida.", "Puedes descargar masivamente reportes factura electrónica y sus PDF's.", "Puedes descargar masivamente formularios 110/210 presentados.","Analizador tributario de exógena", "Esta herramienta es de apoyo para la temporada Agto a Oct 2026."],
-        nota: "<p>Para brindarle un soporte técnico oportuno, requerimos conectarnos de forma remota a su equipo a través de <b>AnyDesk</b>.</p><br><p>Tenga en cuenta que este acceso quedará registrado de manera individual en cada computadora durante la instalación. Por su seguridad, nuestro equipo se comunicará exclusivamente al número de móvil o @usuario registrado con nosotros.</p><br><p>Asimismo, le recordamos que el funcionamiento de nuestra herramienta depende de plataformas de terceros integradas; cualquier cambio en los parámetros de dichas plataformas nos exime de responsabilidad sobre la continuidad del servicio.</p><br><p><b>RECUERDE:</b> Es importante ver el videotutorial antes de adquirir la herramienta. Le pedimos disponer de unos 15 minutos mientras realizamos la instalación y pruebas ingresando a un perfil de contribuyente.</p><br><div class=\"warranty-policy-box\" style=\"margin-top: 14px; padding: 14px 16px; background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.25); border-radius: 10px;\"><strong style=\"color: var(--text-primary); font-size: 0.95rem; display: block; margin-bottom: 8px;\">Garantía y Licencia de Uso:</strong><ul style=\"margin: 0 0 10px 18px; padding: 0; font-size: 0.88rem; color: var(--text-secondary); line-height: 1.55;\"><li><b>Licencia sin fecha de vencimiento:</b> Herramienta de pago único para la temporada tributaria sin cobros mensuales.</li><li><b>Entrega probada:</b> Asistencia para validar la descarga de reportes y formularios en su perfil de prueba.</li></ul><p style=\"margin: 0; font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;\"><b>Soporte técnico:</b> Conexión y acompañamiento paso a paso vía AnyDesk en su computador.</p></div>",
+etiqueta: "ACTIVA",
+        desc: "<b>REF009</b><p><b>Concilias Bancos?</b>; esta es una herramienta orientada principalmente a profesionales de finanzas, contabilidad, ingeniería y análisis de datos que requieren estructurar información tabular atrapada en archivos PDF. <br><br><b>Nota importante:</b> Incluye beneficios que todo aquel que analiza datos debe tener si tu día a día es conciliar bancos, garantizando la privacidad y manejando informacion cofidencial de manera local sin exponer en la web.</b>",
+        caracteristicas: ["<p><b>Conversión avanzada a Excel:</b> Es su función más destacada. Permite seleccionar tablas manualmente o usar detección automática para exportar datos limpios a .xlsx o .csv, ajustando filas, columnas y delimitadores antes de convertir.</p>","<p><b>Múltiples formatos de salida:</b> Convierte archivos PDF a Word, PowerPoint, AutoCAD (DWG/DXF), HTML, imágenes y texto plano.</p>", "<p><b>Motor OCR integrado:</b> Reconoce y extrae texto o tablas desde documentos escaneados o imágenes fotográficas en varios idiomas.</p>" , "<p><b>Procesamiento por lotes (Batch):</b> Permite convertir carpetas enteras de archivos PDF de manera simultánea sin intervención manual paso a paso.</p>", "<p><b>Edición y seguridad:</b> Incluye herramientas para modificar texto directamente en el PDF, agregar páginas, crear formularios interactivos, añadir firmas digitales y cifrar con contraseñas.</p>"],
+        nota: "Se trata de una aplicación ejecutable (EXE) ajustada para mantener siempre la sesión activa y sin límites de tiempo; la aplicación se mantiene a la fecha completamente estable. <br><br><p><b>Acompañamiento AnyDesk:</b> Se recomienda tener instalado AnyDesk para conectarnos remotamente, asistir la instalación y realizar pruebas de funcionalidad con sus archivos PDF.</p> <br><p>Manejamos pago local COP y Binance USDT (Precio: <b>USDT $7</b> mediante Binance).</p> <br><div class=\"warranty-policy-box\" style=\"margin-top: 12px; padding: 14px 16px; background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.25); border-radius: 10px;\"><strong style=\"color: var(--text-primary); font-size: 0.95rem; display: block; margin-bottom: 8px;\">Garantía y Licencia Permanente:</strong><ul style=\"margin: 0 0 10px 18px; padding: 0; font-size: 0.88rem; color: var(--text-secondary); line-height: 1.55;\"><li><b>Sesión continua:</b> Herramienta optimizada sin vencimiento de licencia ni cobros periódicos.</li><li><b>Recomendación clave:</b> Se recomienda no actualizar y mantener la versión inicial para garantizar la compatibilidad local.</li></ul><p style=\"margin: 0; font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;\"><b>Importante:</b> Para hacer efectiva la garantía y asistencia técnica es indispensable permitir la conexión remota vía AnyDesk.</p></div>",
         precio: "COP $20.000",
         tipoPago: "Pago único",
-        video: "video/ReportePN.mp4",
-        youtube: "https://youtu.be/qa_wJjN3Nvo",
-        fotos: ["img/p12-0.webp", "img/p12-1.webp", "img/p12-2.webp", "img/p12-3.webp"]
+        video: "video/pdfextractpro.mp4",
+        youtube: "https://youtu.be/Oi_HuA9jlL0",
+        fotos: ["img/p14-0.webp", "img/p14-1.webp", "img/p14-2.webp"]
     },
+      
 {
         id: 4,
         nombre: "Microsoft 365 Genuina (1 año)",

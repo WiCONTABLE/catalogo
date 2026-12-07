@@ -24,7 +24,7 @@ const productos = [
         url: "pdfs-downloader.html",
         formato: "Extensión Web .crx",
         mostrarTecnica: true,
-        etiqueta: "ACTIVA",
+        etiqueta: "MANTENIMIENTO",
         desc: "<b>REF006</b> <p>Descarga, organiza y transforma tus documentos electrónicos en información contable.</p><p>Consulta y descarga de forma individual o masiva documentos de la DIAN en PDF, ZIP y XML, según su disponibilidad. Evita descargas repetidas, personaliza nombres de archivos y extrae información a Excel. Diseñada para contadores, auxiliares contables, revisores fiscales y empresas.</p><br><b>Actualizada el 16-11-2026</b>",
         caracteristicas: [
             "<div class=\"feature-block\"><p class=\"feature-block-title\">🚀 Simplifica tu gestión documental y contable</p><p>Seis módulos en una sola herramienta para reducir tareas repetitivas de consulta, descarga, renombrado y extracción de información.</p></div>",
@@ -45,8 +45,8 @@ const productos = [
         nota: "<p>En <b>WiCONTABLE</b> queremos que puedas comenzar a utilizar nuestra herramienta de forma segura, sencilla y con el acompañamiento necesario.</p><br><p><b>🖥️ Instalación y asistencia remota</b></p><p>Para realizar la instalación, configuración inicial y pruebas de funcionamiento, nuestro equipo técnico utiliza <b>AnyDesk</b>, una herramienta de conexión remota que nos permite brindarte asistencia directamente en tu computador.</p><p>Cada equipo se registra de manera individual durante el proceso de instalación. Por tu seguridad, las comunicaciones de soporte se realizan exclusivamente a través del número de celular o usuario de contacto que hayas registrado con nosotros.</p><p>La conexión remota requiere tu autorización y participación durante la asistencia.</p><br><p><b>🎥 Videotutorial antes de adquirir</b></p><p>Te recomendamos <b>ver el videotutorial antes de realizar la compra</b> para conocer sus funcionalidades y requisitos.</p><br><p><b>⏱️ Tiempo de instalación y pruebas</b></p><p>Te sugerimos disponer de aproximadamente <b>15 minutos</b> para la instalación y configuración inicial con registros para pruebas.</p><br><p><b>🔄 Compatibilidad con los servicios de la DIAN</b></p><p>Nuestra herramienta interactúa con portales de terceros; cuando se presenten cambios que afecten el funcionamiento, evaluaremos su impacto para realizar los ajustes viables.</p><br><div class=\"warranty-policy-box\" style=\"margin-top: 14px; padding: 14px 16px; background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.25); border-radius: 10px;\"><strong style=\"color: var(--text-primary); font-size: 0.95rem; display: block; margin-bottom: 8px;\">Garantía y Licencia de Uso:</strong><ul style=\"margin: 0 0 10px 18px; padding: 0; font-size: 0.88rem; color: var(--text-secondary); line-height: 1.55;\"><li><b>Licencia sin fecha de vencimiento:</b> Pago único sin mensualidades mientras se mantengan las condiciones técnicas de la DIAN.</li><li><b>Entrega probada y garantizada:</b> Verificación de funcionamiento en vivo durante la instalación con registros de prueba.</li></ul><p style=\"margin: 0; font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;\"><b>Asistencia técnica:</b> Instalación y soporte remoto vía AnyDesk directo en su computador.</p></div>",
         precio: "COP $50.000",
         tipoPago: "Pago único",
-        video: "video/Pdfs.mp4",
-        youtube: "https://youtu.be/ehYYA0f8vws",
+        video: "video/WiCONTABLE.mp4",
+        youtube: "",
         fotos: ["img/p2-0.webp", "img/p2-1.webp", "img/p2-2.webp","img/p2-3.webp","img/p2-4.webp","img/p2-5.webp","img/p2-6.webp"]
     }, 
             

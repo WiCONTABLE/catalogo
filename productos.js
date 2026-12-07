@@ -47,7 +47,7 @@ const productos = [
         tipoPago: "Pago único",
         video: "video/WiCONTABLE.mp4",
         youtube: "",
-        fotos: ["img/p2-0.webp", "img/p2-1.webp", "img/p2-2.webp","img/p2-3.webp","img/p2-4.webp","img/p2-5.webp","img/p2-6.webp"]
+        fotos: ["img/p2-0.webp", "img/p2-1.webp", "img/p2-2.webp","img/p2-3.webp","img/p2-4.webp","img/p2-5.webp","img/p2-6.webp","img/p2-7.webp"]
     }, 
             
      {

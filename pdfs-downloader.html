@@ -3286,7 +3286,7 @@
                 ytUrl = p.video.trim();
             }
 
-            const dateBadgeHTML = updateDate ? `<span class="btn-video-date">${p.id === currentProductId ? updateDate.replace(/^Actualizad[oa] el /i, 'Video del ') : updateDate}</span>` : '';
+            const dateBadgeHTML = updateDate ? `<span class="btn-video-date">${p.id === currentProductId ? updateDate.replace(/^Actualizad[oa] el /i, 'Actualizada el ') : updateDate}</span>` : '';
 
             if (targetLocalMp4 || targetYtId) {
                 videoBtnHTML = `<button onclick="openVideoModal('${targetYtId}', '${targetLocalMp4}', '${ytUrl}')" class="btn-ver-funcionamiento">

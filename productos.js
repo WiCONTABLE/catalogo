@@ -24,7 +24,7 @@ const productos = [
         url: "pdfs-downloader.html",
         formato: "Extensión Web .crx",
         mostrarTecnica: true,
-        etiqueta: "MANTENIMIENTO",
+        etiqueta: "!NUEVO¡",
         desc: "<b>REF006</b> <p>Descarga, organiza y transforma tus documentos electrónicos en información contable.</p><p>Consulta y descarga de forma individual o masiva documentos de la DIAN en PDF, ZIP y XML, según su disponibilidad. Evita descargas repetidas, personaliza nombres de archivos y extrae información a Excel. Diseñada para contadores, auxiliares contables, revisores fiscales y empresas.</p><br><b>Actualizada el 07-12-2026</b>",
         caracteristicas: [
             "<div class=\"feature-block\"><p class=\"feature-block-title\">🚀 Simplifica tu gestión documental y contable</p><p>Seis módulos en una sola herramienta para reducir tareas repetitivas de consulta, descarga, renombrado y extracción de información.</p></div>",

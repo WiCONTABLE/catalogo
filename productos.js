@@ -22,7 +22,7 @@ const productos = [
         precio: "COP $30.000",
         tipoPago: "Pago único",
         video: "video/RUT2026.mp4",
-        youtube: "https://www.youtube.com/watch?v=1wLEFzIwj38",
+        youtube: "https://youtu.be/4FSVsSZjvLE",
         fotos: ["img/p3-0.webp", "img/p3-1.webp", "img/p3-2.webp", "img/p3-3.webp"]
     },
                   {

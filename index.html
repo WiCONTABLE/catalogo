@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>WiCONTABLE | Catálogo Contable</title>
-    <link rel="icon" href="https://wicontable.com/img/logowi.webp" type="image/png" sizes="48x48">
+    <link rel="icon" href="https://wicontable.com/img/logowi.webp" type="image/webp" sizes="48x48">
     <link rel="canonical" href="https://wicontable.com/">
     <meta name="description" content="Automatiza procesos contables, ahorra horas de trabajo y optimiza tu gestión tributaria con herramientas especializadas sin pagos recurrentes.">
     <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -3537,7 +3537,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script src="productos.js"></script>
+    <script src="productos.js?v=20261223c"></script>
     <script>
         /* ==========================================================================
            1. THEME: MODO CLARO EXCLUSIVO
@@ -3626,7 +3626,7 @@
 
             filtered.forEach((p, idx) => {
                 const card = document.createElement('div');
-                const isNuevo = p.etiqueta && p.etiqueta.toUpperCase().includes('NUEVO');
+                const isNuevo = p.etiqueta && p.etiqueta.toUpperCase().includes('NUEV');
                 card.className = 'product-card' + (isNuevo ? ' product-card-nuevo' : '');
 
                 // Extract REF code
@@ -3643,7 +3643,7 @@
                 if (p.etiqueta) {
                     const upper = p.etiqueta.toUpperCase();
                     let badgeClass = 'badge-status-activa';
-                    if (upper.includes('NUEVO')) badgeClass = 'badge-status-nuevo';
+                    if (upper.includes('NUEV')) badgeClass = 'badge-status-nuevo';
                     else if (upper.includes('MANTEN')) badgeClass = 'badge-status-manten';
                     else if (upper.includes('PROD')) badgeClass = 'badge-status-prod';
                     else if (upper.includes('AGOTADO')) badgeClass = 'badge-status-agotado';

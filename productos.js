@@ -23,7 +23,7 @@ const productos = [
         tipoPago: "Pago único",
         video: "video/RUT2026.mp4",
         youtube: "https://www.youtube.com/watch?v=1wLEFzIwj38",
-        fotos: ["img/p3-0.webp", "img/p3-1.webp"]
+        fotos: ["img/p3-0.webp", "img/p3-1.webp", "img/p3-2.webp", "img/p3-3.webp"]
     },
                   {
         id: 7,

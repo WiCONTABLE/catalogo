@@ -3,10 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Consulta Datos NIT (DIAN) - WiCONTABLE</title>
+    <title>Consulta Datos NIT (DIAN) – Versión 2.0 - WiCONTABLE</title>
     <link rel="icon" href="https://wicontable.com/img/logowi.webp" type="image/webp" sizes="48x48">
     <link rel="canonical" href="https://wicontable.com/consulta-datos-nit.html">
-    <meta name="description" content="Consulta masiva y automática de NIT en el portal DIAN. Obtén el nombre y estado del RUT de personas naturales y jurídicas sin captchas ni procesos manuales.">
+    <meta name="description" content="Consulta Datos NIT (DIAN) Versión 2.0: automatiza la verificación masiva de NIT, estado e inconsistencias del RUT, proveedores ficticios y exportación a Excel.">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta http-equiv="X-Content-Type-Options" content="nosniff">
     <link rel="preload" as="image" href="img/p3-0.webp" type="image/webp" fetchpriority="high">
@@ -15,10 +15,10 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@wicontable">
     <meta name="twitter:creator" content="@wicontable">
-    <meta name="twitter:title" content="Consulta Datos NIT (DIAN) - WiCONTABLE">
-    <meta name="twitter:description" content="Consulta masiva y automática de NIT en el portal DIAN. Obtén el nombre y estado del RUT de personas naturales y jurídicas sin captchas ni procesos manuales.">
+    <meta name="twitter:title" content="Consulta Datos NIT (DIAN) – Versión 2.0 - WiCONTABLE">
+    <meta name="twitter:description" content="Consulta Datos NIT (DIAN) Versión 2.0: automatiza la verificación masiva de NIT, estado e inconsistencias del RUT, proveedores ficticios y exportación a Excel.">
     <meta name="twitter:image" content="https://wicontable.com/img/p3-0.webp">
-    <meta name="twitter:image:alt" content="Consulta Datos NIT (DIAN) - WiCONTABLE">
+    <meta name="twitter:image:alt" content="Consulta Datos NIT (DIAN) – Versión 2.0 - WiCONTABLE">
 
     <!-- Schema.org Structured Data (JSON-LD) -->
     <script type="application/ld+json">
@@ -28,7 +28,8 @@
         {
           "@type": "SoftwareApplication",
           "@id": "https://wicontable.com/consulta-datos-nit.html#software",
-          "name": "Consulta Datos NIT (DIAN)",
+          "name": "Consulta Datos NIT (DIAN) – Versión 2.0",
+          "softwareVersion": "2.0",
           "applicationCategory": "BusinessApplication",
           "operatingSystem": "Windows, MacOS (Google Chrome, Brave, Microsoft Edge)",
           "offers": {
@@ -39,7 +40,7 @@
             "availability": "https://schema.org/InStock",
             "url": "https://wicontable.com/consulta-datos-nit.html"
           },
-          "description": "Consulta masiva y automática de NIT en el portal DIAN. Obtén el nombre y estado del RUT de personas naturales y jurídicas sin captchas ni procesos manuales.",
+          "description": "Consulta Datos NIT (DIAN) Versión 2.0: automatiza la verificación individual y masiva de NIT, estado e inconsistencias del RUT, responsabilidades tributarias, proveedores ficticios y exportación a Excel.",
           "image": "https://wicontable.com/img/p3-0.webp",
           "author": {
             "@type": "Organization",
@@ -50,10 +51,10 @@
         {
           "@type": "Product",
           "@id": "https://wicontable.com/consulta-datos-nit.html#product",
-          "name": "Consulta Datos NIT (DIAN)",
+          "name": "Consulta Datos NIT (DIAN) – Versión 2.0",
           "sku": "REF005",
           "image": "https://wicontable.com/img/p3-0.webp",
-          "description": "Consulta masiva y automática de NIT en el portal DIAN. Obtén el nombre y estado del RUT de personas naturales y jurídicas sin captchas ni procesos manuales.",
+          "description": "Consulta Datos NIT (DIAN) Versión 2.0: automatiza la verificación individual y masiva de NIT, estado e inconsistencias del RUT, responsabilidades tributarias, proveedores ficticios y exportación a Excel.",
           "brand": {
             "@type": "Brand",
             "name": "WiCONTABLE"
@@ -89,7 +90,7 @@
             {
               "@type": "ListItem",
               "position": 3,
-              "name": "Consulta Datos NIT (DIAN)",
+              "name": "Consulta Datos NIT (DIAN) – Versión 2.0",
               "item": "https://wicontable.com/consulta-datos-nit.html"
             }
           ]
@@ -98,8 +99,8 @@
     }
     </script>
     
-    <meta property="og:title" content="Consulta Datos NIT (DIAN) - WiCONTABLE">
-    <meta property="og:description" content="Consulta masiva y automática de NIT en el portal DIAN. Obtén el nombre y estado del RUT de personas naturales y jurídicas sin captchas ni procesos manuales.">
+    <meta property="og:title" content="Consulta Datos NIT (DIAN) – Versión 2.0 - WiCONTABLE">
+    <meta property="og:description" content="Consulta Datos NIT (DIAN) Versión 2.0: automatiza la verificación masiva de NIT, estado e inconsistencias del RUT, proveedores ficticios y exportación a Excel.">
     <meta property="og:image" content="https://wicontable.com/img/p3-0.webp">
     <meta property="og:url" content="https://wicontable.com/consulta-datos-nit.html">
     <meta property="og:type" content="website">
@@ -1178,16 +1179,19 @@
             box-shadow: 0 0 14px rgba(59, 130, 246, 0.25);
         }
 
-        .badge-status-manten {
+        .badge-status-manten,
+        .badge-status-prod {
             background: rgba(245, 158, 11, 0.15);
-            color: #F59E0B;
-            border: 1px solid rgba(245, 158, 11, 0.35);
+            color: #FBBF24;
+            border: 1px solid rgba(245, 158, 11, 0.3);
+            box-shadow: 0 0 12px rgba(245, 158, 11, 0.15);
         }
 
-        .badge-status-prod {
-            background: rgba(59, 130, 246, 0.15);
-            color: #3B82F6;
-            border: 1px solid rgba(59, 130, 246, 0.35);
+        [data-theme="dark"] .badge-status-manten,
+        [data-theme="dark"] .badge-status-prod {
+            background: rgba(245, 158, 11, 0.2);
+            color: #FCD34D;
+            border-color: rgba(251, 191, 36, 0.35);
         }
 
         .badge-status-agotado {
@@ -2789,7 +2793,7 @@
                     <span class="breadcrumbs-sep">/</span>
                     <span>Extensión Web .crx</span>
                     <span class="breadcrumbs-sep">/</span>
-                    <span class="breadcrumbs-active">Consulta Datos NIT (DIAN)</span>
+                    <span class="breadcrumbs-active">Consulta Datos NIT (DIAN) – Versión 2.0</span>
                 </div>
 
                 <div class="product-grid-layout">
@@ -2799,10 +2803,10 @@
                             <span class="gallery-badge badge-status badge-status-activa">ACTIVA</span>
                             <div class="slides-container" id="slidesContainer">
                                 <div class="slide-img-box">
-                                    <img src="img/p3-0.webp" alt="Consulta Datos NIT (DIAN)" width="600" height="600" fetchpriority="high">
+                                    <img src="img/p3-0.webp" alt="Consulta Datos NIT (DIAN) – Versión 2.0 - Interfaz principal y consulta masiva" width="600" height="600" fetchpriority="high">
                                 </div>
                                 <div class="slide-img-box">
-                                    <img data-src="img/p3-1.webp" alt="Consulta Datos NIT (DIAN)" width="600" height="600" loading="lazy">
+                                    <img data-src="img/p3-1.webp" alt="Consulta Datos NIT (DIAN) – Versión 2.0 - Panel de consulta RUT e inconsistencias" width="600" height="600" loading="lazy">
                                 </div>
                             </div>
                             
@@ -2812,10 +2816,10 @@
 
                         <div class="thumbnails-row">
                             <div class="thumb-item active" onclick="goToSlide(0)">
-                                <img src="img/p3-0.webp" alt="Consulta Datos NIT (DIAN)" width="58" height="58" loading="lazy">
+                                <img src="img/p3-0.webp" alt="Miniatura 1 Consulta Datos NIT (DIAN) – Versión 2.0" width="58" height="58" loading="lazy">
                             </div>
                             <div class="thumb-item " onclick="goToSlide(1)">
-                                <img data-src="img/p3-1.webp" alt="Consulta Datos NIT (DIAN)" width="58" height="58" loading="lazy">
+                                <img data-src="img/p3-1.webp" alt="Miniatura 2 Consulta Datos NIT (DIAN) – Versión 2.0" width="58" height="58" loading="lazy">
                             </div>
                         </div>
 
@@ -2826,7 +2830,7 @@
                                 <span>Soporte técnico e instalación</span>
                             </div>
                             <div class="support-card-text">
-                                <p>Para brindarle un soporte técnico oportuno, requerimos conectarnos de forma remota a su equipo a través de <b>AnyDesk</b>.</p><br><p>Tenga en cuenta que este acceso quedará registrado de manera individual en cada computadora durante la instalación. Por su seguridad, nuestro equipo se comunicará exclusivamente al número de móvil o @usuario registrado con nosotros.</p><br><p>Asimismo, le recordamos que el funcionamiento de nuestra herramienta depende de plataformas de terceros integradas; cualquier cambio en los parámetros de dichas plataformas nos exime de responsabilidad sobre la continuidad del servicio.</p><br><p><b>RECUERDE:</b> Es importante ver el videotutorial antes de adquirir la herramienta. Le pedimos disponer de unos 15 minutos mientras realizamos la instalación y pruebas con un listado de NITs.</p><br><div class="warranty-policy-box" style="margin-top: 14px; padding: 14px 16px; background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.25); border-radius: 10px;"><strong style="color: var(--text-primary); font-size: 0.95rem; display: block; margin-bottom: 8px;">Garantía y Licencia de Uso:</strong><ul style="margin: 0 0 10px 18px; padding: 0; font-size: 0.88rem; color: var(--text-secondary); line-height: 1.55;"><li><b>Licencia sin fecha de vencimiento:</b> Pago único sin cobros periódicos para consultas masivas automatizadas.</li><li><b>Entrega probada:</b> Acompañamiento inicial para comprobar las consultas con su propio listado de NITs.</li></ul><p style="margin: 0; font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;"><b>Soporte técnico:</b> Instalación y validación remota mediante AnyDesk en su equipo.</p></div>
+                                <p>En <b>WiCONTABLE</b> queremos que puedas comenzar a utilizar nuestra herramienta de forma segura, sencilla y con el acompañamiento necesario.</p><br><p><b>🖥️ Instalación y asistencia remota</b></p><p>Para realizar la instalación, configuración inicial y pruebas de funcionamiento, nuestro equipo técnico utiliza <b>AnyDesk</b>, una herramienta de conexión remota que nos permite brindarte asistencia directamente en tu computador.</p><p>Cada equipo se registra de manera individual durante el proceso de instalación (<b>licencia vinculada al equipo</b>). Por tu seguridad, las comunicaciones de soporte se realizan exclusivamente a través del número de celular o usuario de contacto que hayas registrado con nosotros.</p><p>La conexión remota requiere tu autorización y participación durante la asistencia.</p><br><p><b>🎥 Videotutorial antes de adquirir</b></p><p>Te recomendamos <b>ver el videotutorial antes de realizar la compra</b> para conocer sus funcionalidades y requisitos.</p><br><p><b>⏱️ Tiempo de instalación y pruebas</b></p><p>Te sugerimos disponer de aproximadamente <b>15 minutos</b> para la instalación y configuración inicial con tu propio listado de NITs para pruebas.</p><br><p><b>🔄 Compatibilidad con los servicios de la DIAN</b></p><p>Nuestra herramienta interactúa con portales de terceros; cuando se presenten cambios que afecten el funcionamiento, evaluaremos su impacto para realizar los ajustes viables.</p><br><div class="warranty-policy-box" style="margin-top: 14px; padding: 14px 16px; background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.25); border-radius: 10px;"><strong style="color: var(--text-primary); font-size: 0.95rem; display: block; margin-bottom: 8px;">Garantía y Licencia de Uso:</strong><ul style="margin: 0 0 10px 18px; padding: 0; font-size: 0.88rem; color: var(--text-secondary); line-height: 1.55;"><li><b>Licencia vinculada al equipo sin fecha de vencimiento:</b> Pago único sin mensualidades mientras se mantengan las condiciones técnicas de la DIAN.</li><li><b>Entrega probada y garantizada:</b> Verificación de funcionamiento en vivo durante la instalación con registros de prueba.</li></ul><p style="margin: 0; font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;"><b>Asistencia técnica:</b> Instalación y soporte remoto vía AnyDesk directo en su computador.</p></div>
                             </div>
                         </div>
                     </div>
@@ -2838,16 +2842,16 @@
                             <span class="ref-code-badge">REF005</span>
                         </div>
 
-                        <h1 class="detail-title">Consulta Datos NIT (DIAN)</h1>
+                        <h1 class="detail-title">Consulta Datos NIT (DIAN) – Versión 2.0</h1>
                         
                         <div class="video-action-row">
                             <button onclick="openVideoModal('1wLEFzIwj38', 'video/RUT2026.mp4', 'https://www.youtube.com/watch?v=1wLEFzIwj38')" class="btn-ver-funcionamiento">
                                 <span class="btn-video-main">🎥 Ver Video de Funcionamiento</span>
-                                <span class="btn-video-date">Actualizada el 05-01-2026</span>
+                                <span class="btn-video-date">Actualizada el 23-12-2026</span>
                             </button>
                         </div>
                         
-                        <div class="detail-desc"><p>Accede desde Windows y/o macOS y verifica de forma masiva, automática y directamente en el portal DIAN el nombre asociado a los NIT de contribuyente Persona Jurídica ó Persona Natural suscritos, sin procesos manuales ni captchas repetitivos.</p><p><br>Ideal para temporada de exógena y validación de los formatos que requieran esta auditoría.</p></div>
+                        <div class="detail-desc"><p><b>¡Deja de consultar los NIT uno por uno!</b> Automatiza la verificación de información tributaria de tus clientes, proveedores y terceros mediante consultas individuales y masivas directamente desde fuentes de la DIAN.</p><p>Carga tu archivo de Excel, inicia la consulta y exporta los resultados para su análisis. Compatible con Windows; ideal para contadores públicos, auxiliares contables, revisores fiscales, auditores y empresas que requieren validar información de terceros y preparar información exógena.</p></div>
 
                         <!-- Purchase Bar (Precio, Botones de Compra y Compartir) -->
                         <div class="purchase-bar">
@@ -2859,11 +2863,11 @@
                                 <button class="btn-add-cart-large" onclick="addToCart(3)">
                                     <span>🛒 Añadir al Pedido</span>
                                 </button>
-                                <a href="https://wa.me/@wicontable?text=¡Hola!%20Deseo%20adquirir%20la%20herramienta%20Consulta%20Datos%20NIT%20(DIAN)" target="_blank" class="btn-wa-direct">
+                                <a href="https://wa.me/@wicontable?text=¡Hola!%20Deseo%20adquirir%20la%20herramienta%20Consulta%20Datos%20NIT%20(DIAN)%20%E2%80%93%20Versi%C3%B3n%202.0" target="_blank" class="btn-wa-direct">
                                     <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397 0 11.948 0c3.176.001 6.163 1.237 8.407 3.483 2.245 2.246 3.48 5.234 3.479 8.414-.004 6.597-5.342 11.945-11.893 11.945-1.996-.001-3.957-.503-5.69-1.462L0 24zm6.59-4.846c1.62.962 3.235 1.467 4.962 1.468 5.334 0 9.673-4.321 9.676-9.635.001-2.574-1.002-4.994-2.825-6.819C16.638 2.344 14.225 1.34 11.66 1.34 6.326 1.34 1.986 5.661 1.983 10.977c-.001 1.8.473 3.559 1.373 5.111l-.995 3.633 3.689-.967z"/></svg>
                                     <span>Preguntar a Wilder</span>
                                 </a>
-                                <a href="https://telegram.me/wicontable?text=¡Hola!%20Deseo%20adquirir%20la%20herramienta%20Consulta%20Datos%20NIT%20(DIAN)" target="_blank" rel="noopener noreferrer" class="btn-tg-direct">
+                                <a href="https://telegram.me/wicontable?text=¡Hola!%20Deseo%20adquirir%20la%20herramienta%20Consulta%20Datos%20NIT%20(DIAN)%20%E2%80%93%20Versi%C3%B3n%202.0" target="_blank" rel="noopener noreferrer" class="btn-tg-direct">
                                     <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 11.944 0zm5.666 8.163l-1.925 9.074c-.145.641-.527.798-1.066.496l-2.955-2.18-1.426 1.374c-.157.158-.29.29-.593.29l.212-3.02 5.5-4.97c.239-.213-.052-.332-.372-.119L8.19 13.342l-2.928-.916c-.636-.2-.65-.636.133-.942l11.442-4.41c.53-.193.994.125.807 1.089z"/></svg>
                                     <span>Preguntar a Wilder</span>
                                 </a>
@@ -2871,10 +2875,10 @@
 
                             <!-- Share Buttons (Debajo del botón de Telegram) -->
                             <div class="tech-spec-bar" style="margin-bottom:0; justify-content: center; width: 100%;">
-                                <a href="https://wa.me/?text=Mira%20esta%20herramienta%20contable:%20*Consulta%20Datos%20NIT%20(DIAN)*%20https%3A%2F%2Fwicontable.com%2Fconsulta-datos-nit.html" target="_blank" class="tech-chip-action">
+                                <a href="https://wa.me/?text=Mira%20esta%20herramienta%20contable:%20*Consulta%20Datos%20NIT%20(DIAN)%20%E2%80%93%20Versi%C3%B3n%202.0*%20https%3A%2F%2Fwicontable.com%2Fconsulta-datos-nit.html" target="_blank" class="tech-chip-action">
                                     <span>📲 Compartir en WhatsApp</span>
                                 </a>
-                                <a href="https://t.me/share/url?url=https%3A%2F%2Fwicontable.com%2Fconsulta-datos-nit.html&text=Mira%20esta%20herramienta%20contable:%20Consulta%20Datos%20NIT%20(DIAN)" target="_blank" rel="noopener noreferrer" class="tech-chip-action tech-chip-tg">
+                                <a href="https://t.me/share/url?url=https%3A%2F%2Fwicontable.com%2Fconsulta-datos-nit.html&text=Mira%20esta%20herramienta%20contable:%20Consulta%20Datos%20NIT%20(DIAN)%20%E2%80%93%20Versi%C3%B3n%202.0" target="_blank" rel="noopener noreferrer" class="tech-chip-action tech-chip-tg">
                                     <span>📲 Compartir en Telegram</span>
                                 </a>
                             </div>
@@ -2886,11 +2890,14 @@
                                 <span>⚡</span>
                                 <span>Beneficios y Funcionalidades Clave</span>
                             </div>
-                            <ul class="features-list">
-                                <li>Carga un archivo EXCEL ó pega directamente los Nits (Sin punto ni comas).</li>
-                                <li>Puedes decidir en consultar CON estado RUT, la cual te anexara si esta: ACTIVO, CANCELADO ó SUSPENDIDO; este proceso valida catpcha y depende si el portal web se encuentre estable.</li>
-                                <li>Puedes decidir en consultar SIN estado RUT, la cual es más ligero y estable; este proceso solo te indica si está registrado o no en la DIAN mediante el módulo inconsisitencias RUT.</li>
-                            </ul>
+                            <div class="features-rich-list">
+                                <div class="feature-block"><p class="feature-block-title">🚀 ¿Qué podrás hacer con esta herramienta?</p><p>Carga tu archivo de Excel, procesa tus registros individuales o masivos directamente desde fuentes de la DIAN y exporta los resultados organizados para su posterior análisis.</p><ul class="feature-sublist"><li>Consultar el estado del RUT e identificar inconsistencias.</li><li>Consultar responsabilidades tributarias disponibles y verificar nombres o razones sociales.</li><li>Cruzar información con el listado de proveedores ficticios y procesar registros duplicados sin omitirlos.</li><li>Exportar resultados a Excel y acceder a formatos y enlaces oficiales de la DIAN.</li></ul></div>
+                                <div class="feature-block"><p class="feature-block-title">🔎 MÓDULO 1 | Inconsistencias R.U.T.</p><ul class="feature-sublist"><li>Consulta individual y masiva de NIT.</li><li>Verificación de nombres, apellidos y razón social.</li><li>Consulta del dígito de verificación.</li><li>Identificación de inconsistencias y publicaciones de la DIAN.</li></ul></div>
+                                <div class="feature-block"><p class="feature-block-title">📋 MÓDULO 2 | Estado R.U.T.</p><ul class="feature-sublist"><li>Consulta del estado del RUT.</li><li>Consulta con y sin responsabilidades tributarias.</li><li>Identificación de información tributaria disponible.</li><li>Cruce con el listado oficial de proveedores ficticios.</li><li>Procesamiento de registros repetidos mediante consultas independientes (sin omitir duplicados).</li></ul></div>
+                                <div class="feature-block"><p class="feature-block-title">📚 MÓDULO 3 | Referencias</p><ul class="feature-sublist"><li>Acceso a formularios e instructivos oficiales.</li><li>Enlaces de consulta tributaria.</li><li>Acceso a formatos y recursos de la DIAN.</li></ul></div>
+                                <div class="feature-block"><p class="feature-block-title">💻 Beneficios adicionales</p><ul class="feature-sublist"><li>Importación y exportación de archivos Excel.</li><li>Consultas sin ingresar usuario ni contraseña.</li><li>Posibilidad de pausar, reanudar y detener consultas.</li><li>Licencia vinculada al equipo.</li><li>Pago único, sin mensualidades.</li><li>Instalación y acompañamiento técnico remoto.</li></ul></div>
+                                <div class="feature-closing"><b>🎯 Ideal para:</b> contadores públicos, auxiliares contables, revisores fiscales, auditores y empresas que necesitan validar información de terceros y preparar la información exógena.</div>
+                            </div>
                         </div>
 
                         <!-- Support Card (Móvil: en celulares queda después de los botones) -->
@@ -2900,7 +2907,7 @@
                                 <span>Soporte técnico e instalación</span>
                             </div>
                             <div class="support-card-text">
-                                <p>Para brindarle un soporte técnico oportuno, requerimos conectarnos de forma remota a su equipo a través de <b>AnyDesk</b>.</p><br><p>Tenga en cuenta que este acceso quedará registrado de manera individual en cada computadora durante la instalación. Por su seguridad, nuestro equipo se comunicará exclusivamente al número de móvil o @usuario registrado con nosotros.</p><br><p>Asimismo, le recordamos que el funcionamiento de nuestra herramienta depende de plataformas de terceros integradas; cualquier cambio en los parámetros de dichas plataformas nos exime de responsabilidad sobre la continuidad del servicio.</p><br><p><b>RECUERDE:</b> Es importante ver el videotutorial antes de adquirir la herramienta. Le pedimos disponer de unos 15 minutos mientras realizamos la instalación y pruebas con un listado de NITs.</p><br><div class="warranty-policy-box" style="margin-top: 14px; padding: 14px 16px; background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.25); border-radius: 10px;"><strong style="color: var(--text-primary); font-size: 0.95rem; display: block; margin-bottom: 8px;">Garantía y Licencia de Uso:</strong><ul style="margin: 0 0 10px 18px; padding: 0; font-size: 0.88rem; color: var(--text-secondary); line-height: 1.55;"><li><b>Licencia sin fecha de vencimiento:</b> Pago único sin cobros periódicos para consultas masivas automatizadas.</li><li><b>Entrega probada:</b> Acompañamiento inicial para comprobar las consultas con su propio listado de NITs.</li></ul><p style="margin: 0; font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;"><b>Soporte técnico:</b> Instalación y validación remota mediante AnyDesk en su equipo.</p></div>
+                                <p>En <b>WiCONTABLE</b> queremos que puedas comenzar a utilizar nuestra herramienta de forma segura, sencilla y con el acompañamiento necesario.</p><br><p><b>🖥️ Instalación y asistencia remota</b></p><p>Para realizar la instalación, configuración inicial y pruebas de funcionamiento, nuestro equipo técnico utiliza <b>AnyDesk</b>, una herramienta de conexión remota que nos permite brindarte asistencia directamente en tu computador.</p><p>Cada equipo se registra de manera individual durante el proceso de instalación (<b>licencia vinculada al equipo</b>). Por tu seguridad, las comunicaciones de soporte se realizan exclusivamente a través del número de celular o usuario de contacto que hayas registrado con nosotros.</p><p>La conexión remota requiere tu autorización y participación durante la asistencia.</p><br><p><b>🎥 Videotutorial antes de adquirir</b></p><p>Te recomendamos <b>ver el videotutorial antes de realizar la compra</b> para conocer sus funcionalidades y requisitos.</p><br><p><b>⏱️ Tiempo de instalación y pruebas</b></p><p>Te sugerimos disponer de aproximadamente <b>15 minutos</b> para la instalación y configuración inicial con tu propio listado de NITs para pruebas.</p><br><p><b>🔄 Compatibilidad con los servicios de la DIAN</b></p><p>Nuestra herramienta interactúa con portales de terceros; cuando se presenten cambios que afecten el funcionamiento, evaluaremos su impacto para realizar los ajustes viables.</p><br><div class="warranty-policy-box" style="margin-top: 14px; padding: 14px 16px; background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.25); border-radius: 10px;"><strong style="color: var(--text-primary); font-size: 0.95rem; display: block; margin-bottom: 8px;">Garantía y Licencia de Uso:</strong><ul style="margin: 0 0 10px 18px; padding: 0; font-size: 0.88rem; color: var(--text-secondary); line-height: 1.55;"><li><b>Licencia vinculada al equipo sin fecha de vencimiento:</b> Pago único sin mensualidades mientras se mantengan las condiciones técnicas de la DIAN.</li><li><b>Entrega probada y garantizada:</b> Verificación de funcionamiento en vivo durante la instalación con registros de prueba.</li></ul><p style="margin: 0; font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;"><b>Asistencia técnica:</b> Instalación y soporte remoto vía AnyDesk directo en su computador.</p></div>
                             </div>
                         </div>
                     </div>
@@ -2925,7 +2932,27 @@
                                 <span class="faq-icon">▼</span>
                             </div>
                             <div class="faq-answer">
-                                Para garantizar la mejor experiencia, es fundamental que visualice previamente el video tutorial de funcionamiento; una vez confirmado el pago, nos pondremos en contacto con usted a través de WhatsApp y AnyDesk para realizar la instalación y activación del producto correspondiente. <br><br><b>💡 Importante: Se requiere alguno de estos navegadores (Chrome - Brave - Edge) para la instalación y recuerde que el rendimiento depende que el pc tenga buen desempeño, sirve para Sistema Operativo Windows y MacOS.</b> <br><br>Adicionalmente, brindaremos un espacio para resolver cualquier inquietud que no haya sido aclarada en el video de apoyo.
+                                Para garantizar la mejor experiencia, es fundamental que visualice previamente el video tutorial de funcionamiento; una vez confirmado el pago, nos pondremos en contacto con usted a través de WhatsApp y AnyDesk para realizar la instalación y activación del producto correspondiente. <br><br><b>💡 Importante: Se requiere sistema operativo Windows 11 para la instalación y recuerde que el rendimiento depende que el pc tenga buen desempeño.</b> <br><br>Adicionalmente, brindaremos un espacio para resolver cualquier inquietud que no haya sido aclarada en el video de apoyo.
+                            </div>
+                        </div>
+
+                        <div class="faq-item" onclick="toggleFaq(this)">
+                            <div class="faq-question">
+                                <span>¿Necesito ingresar usuario o contraseña de la DIAN para realizar las consultas?</span>
+                                <span class="faq-icon">▼</span>
+                            </div>
+                            <div class="faq-answer">
+                                No. Las consultas se ejecutan directamente desde fuentes públicas oficiales de la DIAN sin ingresar usuario ni contraseña. Además, durante el proceso cuentas con controles para <b>pausar, reanudar y detener</b> las consultas en cualquier momento.
+                            </div>
+                        </div>
+
+                        <div class="faq-item" onclick="toggleFaq(this)">
+                            <div class="faq-question">
+                                <span>¿Cómo maneja la Versión 2.0 los NIT repetidos y el cruce con proveedores ficticios?</span>
+                                <span class="faq-icon">▼</span>
+                            </div>
+                            <div class="faq-answer">
+                                Si tu archivo de Excel contiene registros duplicados o repetidos, la herramienta los procesa mediante consultas independientes sin omitirlos. Adicionalmente, en el <b>Módulo Estado R.U.T.</b> realiza el cruce automático con el listado oficial de proveedores ficticios de la DIAN y exporta los resultados completos a Excel para tu auditoría o información exógena.
                             </div>
                         </div>
 
@@ -3074,7 +3101,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script src="productos.js?v=20261125"></script>
+    <script src="productos.js?v=20261223"></script>
     <script>
         const currentProductId = 3;
         let currentSlide = 0;
@@ -3208,10 +3235,16 @@
             const existingGallery = root.querySelector('.slides-container');
 
             // Optimización LCP con Sincronización Dinámica Total:
-            // Actualiza título, descripción, precio, video, insignia de existencia (DISPONIBLE/AGOTADO/ACTIVA/PRODUCCIÓN),
-            // botones de compra y notas de soporte sin destruir el nodo heroico de la imagen.
+            // Actualiza título, metadatos, descripción, precio, video, insignia de existencia,
+            // botones de compra, características/módulos y notas de soporte sin destruir el nodo heroico de la imagen.
             if (existingGallery && existingTitle && p.id === currentProductId) {
                 if (existingTitle.innerText !== p.nombre) existingTitle.innerText = p.nombre;
+                const activeBc = root.querySelector('.breadcrumbs-active');
+                if (activeBc && activeBc.innerText !== p.nombre) activeBc.innerText = p.nombre;
+                const formatBadgeEl = root.querySelector('.format-badge');
+                if (formatBadgeEl && formatBadgeEl.innerText !== formatText) formatBadgeEl.innerText = formatText;
+                const refBadgeEl = root.querySelector('.ref-code-badge');
+                if (refBadgeEl && refCode && refBadgeEl.innerText !== refCode) refBadgeEl.innerText = refCode;
                 const descEl = root.querySelector('.detail-desc');
                 if (descEl && cleanDesc) descEl.innerHTML = cleanDesc;
                 const priceEl = root.querySelector('.price-main');
@@ -3264,11 +3297,11 @@
                             <button class="btn-add-cart-large" onclick="addToCart(${p.id})">
                                 <span>🛒 Añadir al Pedido</span>
                             </button>
-                            <a href="https://wa.me/@wicontable?text=¡Hola!%20Deseo%20preguntar%20acerca%20de%20${encodeURIComponent(p.nombre)}" target="_blank" class="btn-wa-direct">
+                            <a href="https://wa.me/@wicontable?text=¡Hola!%20Deseo%20adquirir%20la%20herramienta%20${encodeURIComponent(p.nombre)}" target="_blank" class="btn-wa-direct">
                                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946C.06 5.348 5.397 0 11.948 0c3.176.001 6.163 1.237 8.407 3.483 2.245 2.246 3.48 5.234 3.479 8.414-.004 6.597-5.342 11.945-11.893 11.945-1.996-.001-3.957-.503-5.69-1.462L0 24zm6.59-4.846c1.62.962 3.235 1.467 4.962 1.468 5.334 0 9.673-4.321 9.676-9.635.001-2.574-1.002-4.994-2.825-6.819C16.638 2.344 14.225 1.34 11.66 1.34 6.326 1.34 1.986 5.661 1.983 10.977c-.001 1.8.473 3.559 1.373 5.111l-.995 3.633 3.689-.967z"></path></svg>
                                 <span>Preguntar a Wilder</span>
                             </a>
-                            <a href="https://telegram.me/wicontable?text=¡Hola!%20Deseo%20preguntar%20acerca%20de%20${encodeURIComponent(p.nombre)}" target="_blank" rel="noopener noreferrer" class="btn-tg-direct">
+                            <a href="https://telegram.me/wicontable?text=¡Hola!%20Deseo%20adquirir%20la%20herramienta%20${encodeURIComponent(p.nombre)}" target="_blank" rel="noopener noreferrer" class="btn-tg-direct">
                                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 11.944 0zm5.666 8.163l-1.925 9.074c-.145.641-.527.798-1.066.496l-2.955-2.18-1.426 1.374c-.157.158-.29.29-.593.29l.212-3.02 5.5-4.97c.239-.213-.052-.332-.372-.119L8.19 13.342l-2.928-.916c-.636-.2-.65-.636.133-.942l11.442-4.41c.53-.193.994.125.807 1.089z"></path></svg>
                                 <span>Preguntar a Wilder</span>
                             </a>
@@ -3276,12 +3309,39 @@
                     }
                 }
 
-                // 3. Sincronización de notas de soporte y garantía
+                // 3. Sincronización dinámica de beneficios y funcionalidades desde productos.js
+                const featuresCard = root.querySelector('.features-card');
+                if (featuresCard && p.caracteristicas) {
+                    const featuresBodyHTML = typeof p.caracteristicas === 'string'
+                        ? `<div class="features-rich-list">${p.caracteristicas}</div>`
+                        : (p.caracteristicas || []).some(c => c.includes('feature-block') || c.includes('feature-closing'))
+                            ? `<div class="features-rich-list">${(p.caracteristicas || []).join('')}</div>`
+                            : `<ul class="features-list">${(p.caracteristicas || []).map(c => `<li>${c}</li>`).join('')}</ul>`;
+                    const existingBody = featuresCard.querySelector('.features-rich-list, .features-list');
+                    if (existingBody) {
+                        existingBody.outerHTML = featuresBodyHTML;
+                    }
+                }
+
+                // 4. Sincronización de notas de soporte y garantía
                 if (p.nota) {
                     const supportTexts = root.querySelectorAll('.support-card-text');
                     supportTexts.forEach(st => {
                         st.innerHTML = p.nota;
                     });
+                }
+
+                // 5. Sincronización de enlaces de compartir
+                const shareBar = root.querySelector('.purchase-bar .tech-spec-bar');
+                if (shareBar) {
+                    shareBar.innerHTML = `
+                        <a href="https://wa.me/?text=Mira%20esta%20herramienta%20contable:%20*${encodeURIComponent(p.nombre)}*%20${encodeURIComponent(window.location.href)}" target="_blank" class="tech-chip-action">
+                            <span>📲 Compartir en WhatsApp</span>
+                        </a>
+                        <a href="https://t.me/share/url?url=${encodeURIComponent(window.location.href)}&text=${encodeURIComponent('Mira esta herramienta contable: ' + p.nombre)}" target="_blank" rel="noopener noreferrer" class="tech-chip-action tech-chip-tg">
+                            <span>📲 Compartir en Telegram</span>
+                        </a>
+                    `;
                 }
 
                 if (typeof initTouchSwipe === 'function') initTouchSwipe();
@@ -3332,7 +3392,7 @@
                                 <span>Soporte técnico e instalación</span>
                             </div>
                             <div class="support-card-text">
-                                <p>Para brindarle un soporte técnico oportuno, requerimos conectarnos de forma remota a su equipo a través de <b>AnyDesk</b>.</p><br><p>Tenga en cuenta que este acceso quedará registrado de manera individual en cada computadora durante la instalación. Por su seguridad, nuestro equipo se comunicará exclusivamente al número de móvil o @usuario registrado con nosotros.</p><br><p>Asimismo, le recordamos que el funcionamiento de nuestra herramienta depende de plataformas de terceros integradas; cualquier cambio en los parámetros de dichas plataformas nos exime de responsabilidad sobre la continuidad del servicio.</p><br><p><b>RECUERDE:</b> Es importante ver el videotutorial antes de adquirir la herramienta. Le pedimos disponer de unos 15 minutos mientras realizamos la instalación y pruebas con un listado de NITs.</p><br><div class="warranty-policy-box" style="margin-top: 14px; padding: 14px 16px; background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.25); border-radius: 10px;"><strong style="color: var(--text-primary); font-size: 0.95rem; display: block; margin-bottom: 8px;">Garantía y Licencia de Uso:</strong><ul style="margin: 0 0 10px 18px; padding: 0; font-size: 0.88rem; color: var(--text-secondary); line-height: 1.55;"><li><b>Licencia sin fecha de vencimiento:</b> Pago único sin cobros periódicos para consultas masivas automatizadas.</li><li><b>Entrega probada:</b> Acompañamiento inicial para comprobar las consultas con su propio listado de NITs.</li></ul><p style="margin: 0; font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;"><b>Soporte técnico:</b> Instalación y validación remota mediante AnyDesk en su equipo.</p></div>
+                                ${p.nota || ''}
                             </div>
                         </div>
                     </div>
@@ -3408,7 +3468,7 @@
                                 <span>Soporte técnico e instalación</span>
                             </div>
                             <div class="support-card-text">
-                                <p>Para brindarle un soporte técnico oportuno, requerimos conectarnos de forma remota a su equipo a través de <b>AnyDesk</b>.</p><br><p>Tenga en cuenta que este acceso quedará registrado de manera individual en cada computadora durante la instalación. Por su seguridad, nuestro equipo se comunicará exclusivamente al número de móvil o @usuario registrado con nosotros.</p><br><p>Asimismo, le recordamos que el funcionamiento de nuestra herramienta depende de plataformas de terceros integradas; cualquier cambio en los parámetros de dichas plataformas nos exime de responsabilidad sobre la continuidad del servicio.</p><br><p><b>RECUERDE:</b> Es importante ver el videotutorial antes de adquirir la herramienta. Le pedimos disponer de unos 15 minutos mientras realizamos la instalación y pruebas con un listado de NITs.</p><br><div class="warranty-policy-box" style="margin-top: 14px; padding: 14px 16px; background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.25); border-radius: 10px;"><strong style="color: var(--text-primary); font-size: 0.95rem; display: block; margin-bottom: 8px;">Garantía y Licencia de Uso:</strong><ul style="margin: 0 0 10px 18px; padding: 0; font-size: 0.88rem; color: var(--text-secondary); line-height: 1.55;"><li><b>Licencia sin fecha de vencimiento:</b> Pago único sin cobros periódicos para consultas masivas automatizadas.</li><li><b>Entrega probada:</b> Acompañamiento inicial para comprobar las consultas con su propio listado de NITs.</li></ul><p style="margin: 0; font-size: 0.85rem; color: var(--text-secondary); line-height: 1.5;"><b>Soporte técnico:</b> Instalación y validación remota mediante AnyDesk en su equipo.</p></div>
+                                ${p.nota || ''}
                             </div>
                         </div>
                     </div>
@@ -3434,7 +3494,27 @@
                                 <span class="faq-icon">▼</span>
                             </div>
                             <div class="faq-answer">
-                                Para garantizar la mejor experiencia, es fundamental que visualice previamente el video tutorial de funcionamiento; una vez confirmado el pago, nos pondremos en contacto con usted a través de WhatsApp y AnyDesk para realizar la instalación y activación del producto correspondiente. <br><br><b>💡 Importante: Se requiere alguno de estos navegadores (Chrome - Brave - Edge) para la instalación y recuerde que el rendimiento depende que el pc tenga buen desempeño, sirve para Sistema Operativo Windows y MacOS.</b> <br><br>Adicionalmente, brindaremos un espacio para resolver cualquier inquietud que no haya sido aclarada en el video de apoyo.
+                                Para garantizar la mejor experiencia, es fundamental que visualice previamente el video tutorial de funcionamiento; una vez confirmado el pago, nos pondremos en contacto con usted a través de WhatsApp y AnyDesk para realizar la instalación y activación del producto correspondiente. <br><br><b>💡 Importante: Se requiere alguno de estos navegadores (Chrome - Brave - Edge) para la instalación y recuerde que el rendimiento depende que el pc tenga buen desempeño, sirve para Sistema Operativo Windows.</b> <br><br>Adicionalmente, brindaremos un espacio para resolver cualquier inquietud que no haya sido aclarada en el video de apoyo.
+                            </div>
+                        </div>
+
+                        <div class="faq-item" onclick="toggleFaq(this)">
+                            <div class="faq-question">
+                                <span>¿Necesito ingresar usuario o contraseña de la DIAN para realizar las consultas?</span>
+                                <span class="faq-icon">▼</span>
+                            </div>
+                            <div class="faq-answer">
+                                No. Las consultas se ejecutan directamente desde fuentes públicas oficiales de la DIAN sin ingresar usuario ni contraseña. Además, durante el proceso cuentas con controles para <b>pausar, reanudar y detener</b> las consultas en cualquier momento.
+                            </div>
+                        </div>
+
+                        <div class="faq-item" onclick="toggleFaq(this)">
+                            <div class="faq-question">
+                                <span>¿Cómo maneja la Versión 2.0 los NIT repetidos y el cruce con proveedores ficticios?</span>
+                                <span class="faq-icon">▼</span>
+                            </div>
+                            <div class="faq-answer">
+                                Si tu archivo de Excel contiene registros duplicados o repetidos, la herramienta los procesa mediante consultas independientes sin omitirlos. Adicionalmente, en el <b>Módulo Estado R.U.T.</b> realiza el cruce automático con el listado oficial de proveedores ficticios de la DIAN y exporta los resultados completos a Excel para tu auditoría o información exógena.
                             </div>
                         </div>
 

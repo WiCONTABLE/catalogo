@@ -2815,7 +2815,7 @@
                                     <img data-src="img/p3-3.webp" alt="Consulta Datos NIT (DIAN) Versión 2.0 - Módulo Referencias DIAN" width="600" height="600" loading="lazy">
                                 </div>
                                 <div class="slide-img-box">
-                                    <img data-src="img/p3-4.webp" alt="Consulta Datos NIT (DIAN) Versión 2.0 - Excel" width="600" height="600" loading="lazy">
+                                    <img data-src="img/p3-4.webp" alt="Consulta Datos NIT (DIAN) Versión 2.0 - Reporte Excel exportado Estado R.U.T." width="600" height="600" loading="lazy">
                                 </div>
                             </div>
                             
@@ -2836,8 +2836,8 @@
                             <div class="thumb-item " onclick="goToSlide(3)">
                                 <img data-src="img/p3-3.webp" alt="Miniatura 4 Referencias DIAN" width="58" height="58" loading="lazy">
                             </div>
-                            <div class="thumb-item " onclick="goToSlide(3)">
-                                <img data-src="img/p3-4.webp" alt="Miniatura 4 Excel" width="58" height="58" loading="lazy">
+                            <div class="thumb-item " onclick="goToSlide(4)">
+                                <img data-src="img/p3-4.webp" alt="Miniatura 5 Reporte Excel Estado R.U.T." width="58" height="58" loading="lazy">
                             </div>
                         </div>
 
@@ -3119,7 +3119,7 @@
     </footer>
 
     <!-- Scripts -->
-    <script src="productos.js?v=20261223c"></script>
+    <script src="productos.js?v=20261225"></script>
     <script>
         const currentProductId = 3;
         let currentSlide = 0;
@@ -3298,6 +3298,7 @@
                         `).join('');
                     }
                     currentSlide = 0;
+                    totalSlides = safePhotos.length;
                     existingGallery.style.transform = 'translateX(0%)';
 
                     const mainCarousel = root.querySelector('.main-carousel');
@@ -3631,6 +3632,8 @@
             mcEl.dataset.swipeInit = 'true';
             let startX = 0;
             let startY = 0;
+            let isMouseDown = false;
+            mcEl.addEventListener('dragstart', (e) => e.preventDefault());
             mcEl.addEventListener('touchstart', (e) => {
                 startX = e.touches[0].clientX;
                 startY = e.touches[0].clientY;
@@ -3643,6 +3646,22 @@
                     else moveSlide(-1);
                 }
             }, { passive: true });
+            mcEl.addEventListener('mousedown', (e) => {
+                if (e.target.closest('.carousel-btn')) return;
+                isMouseDown = true;
+                startX = e.clientX;
+                startY = e.clientY;
+            });
+            window.addEventListener('mouseup', (e) => {
+                if (!isMouseDown) return;
+                isMouseDown = false;
+                const diffX = startX - e.clientX;
+                const diffY = startY - e.clientY;
+                if (Math.abs(diffX) > 40 && Math.abs(diffX) > Math.abs(diffY)) {
+                    if (diffX > 0) moveSlide(1);
+                    else moveSlide(-1);
+                }
+            });
         }
 
         function loadDeferredImages() {
